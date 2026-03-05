@@ -1,0 +1,26 @@
+# This is a basic workflow to help you get started with Actions
+
+name: A basic workflow
+
+# Controls when the workflow will run
+on: push
+jobs:
+  job1:
+    name: first job to run
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step one
+        uses: actions/checkout@v4
+      - name: Step two
+        run: ls -la
+      - name: Third Step
+        run: pwd
+  job2:
+    name: Second job to run
+    runs-on: windows-latest
+    steps:
+      - name: Step one of job2
+        uses: actions/checkout@v4
+      - name: Step two of job2
+        run: pwd
+        
